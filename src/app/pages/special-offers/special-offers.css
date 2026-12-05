@@ -1,23 +1,19 @@
-.card {
-  border: 2px solid rgba(244, 114, 182, 0.6);
-}
-
 .discount {
   display: inline-block;
-  background: linear-gradient(135deg, #fb7185, #e11d48);
+  background-color: #b5838d;
   color: white;
-  font-weight: bold;
-  padding: 5px 15px;
+  padding: 4px 14px;
   border-radius: 20px;
+  font-size: 14px;
 }
 
 .old {
   text-decoration: line-through;
-  color: #9f7a8c;
+  color: #a39a9c;
 }
 
 .final {
-  font-size: 22px;
+  font-size: 21px;
   font-weight: bold;
-  color: #be185d;
+  color: #3f3a3c;
 }
