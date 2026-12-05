@@ -7,9 +7,9 @@
       <p>Category: {{ product.category | titlecase }}</p>
       <p>{{ product.description | slice: 0 : 100 }}</p>
 
-      <p>Original Price: {{ product.price | currency: 'JOD' }}</p>
+      <p>Original Price: {{ product.price | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
       <p>Discount: {{ product.discount | percent }}</p>
-      <p class="final">Final Price: {{ finalPrice | currency: 'JOD' }}</p>
+      <p class="final">Final Price: {{ finalPrice | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
       <p>Final Price (2 decimals): {{ finalPrice | number: '1.2-2' }}</p>
 
       @if (product.isAvailable) {

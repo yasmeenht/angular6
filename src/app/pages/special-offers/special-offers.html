@@ -10,8 +10,8 @@
       <img [src]="product.image" [alt]="product.name" />
       <h3>{{ product.name | titlecase }}</h3>
       <p class="discount">{{ product.discount | percent }} OFF</p>
-      <p class="old">{{ product.price | currency: 'JOD' }}</p>
-      <p class="final">{{ getFinalPrice(product) | currency: 'JOD' }}</p>
+      <p class="old">{{ product.price | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
+      <p class="final">{{ getFinalPrice(product) | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
       <a class="btn" [routerLink]="['/product-details', product.id]">View Details</a>
     </div>
   }

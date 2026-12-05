@@ -12,7 +12,7 @@
       <h3>{{ product.name | uppercase }}</h3>
       <p class="category">{{ product.category | titlecase }}</p>
       <p>{{ product.description | slice: 0 : 50 }}...</p>
-      <p>Price: {{ product.price | currency: 'JOD' }}</p>
+      <p>Price: {{ product.price | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
       <p>Price (2 decimals): {{ product.price | number: '1.2-2' }}</p>
       <p>
         Discount:

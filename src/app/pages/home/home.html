@@ -25,7 +25,7 @@
     <div class="card">
       <img [src]="product.image" [alt]="product.name" />
       <h3>{{ product.name | titlecase }}</h3>
-      <p>Price: {{ product.price | currency: 'JOD' }}</p>
+      <p>Price: {{ product.price | currency: 'JOD ' : 'symbol' : '1.2-2' }}</p>
       <p>Discount: {{ product.discount | percent }}</p>
       <a class="btn" [routerLink]="['/product-details', product.id]">View Details</a>
     </div>
