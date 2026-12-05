@@ -1,0 +1,29 @@
+.navbar {
+  background-color: #020617;
+  padding: 15px 40px;
+  border-bottom: 3px solid #2dd4bf;
+}
+
+.logo {
+  color: #2dd4bf;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 40px;
+}
+
+.links {
+  display: inline;
+}
+
+.links a {
+  color: #cbd5e1;
+  margin-right: 15px;
+  padding: 6px 10px;
+  text-decoration: none;
+}
+
+.links a.active {
+  background-color: #2dd4bf;
+  color: #020617;
+}

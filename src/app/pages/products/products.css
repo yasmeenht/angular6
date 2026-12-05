@@ -1,0 +1,34 @@
+.card {
+  border-width: 2px;
+}
+
+.category {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.available {
+  background-color: #1e293b;
+}
+
+.unavailable {
+  background-color: #334155;
+  opacity: 0.5;
+}
+
+.offer {
+  display: inline-block;
+  background-color: orange;
+  color: black;
+  padding: 3px 8px;
+}
+
+.big-discount {
+  color: #f87171;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.small-discount {
+  color: #facc15;
+}

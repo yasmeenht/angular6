@@ -1,0 +1,31 @@
+.details {
+  margin: 30px 40px;
+  background-color: #1e293b;
+  padding: 20px;
+  border: 1px solid #2dd4bf;
+}
+
+.details img {
+  width: 400px;
+  float: left;
+  margin-right: 30px;
+}
+
+.info {
+  overflow: hidden;
+}
+
+.info h2 {
+  color: #2dd4bf;
+  margin-top: 0;
+}
+
+.final {
+  color: #4ade80;
+  font-size: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+}

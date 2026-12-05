@@ -1,0 +1,25 @@
+.welcome {
+  padding: 40px;
+  border-left: 6px solid #2dd4bf;
+  margin: 20px 40px;
+  background-color: #1e293b;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin: 0 40px;
+}
+
+.stat {
+  flex: 1;
+  background-color: #1e293b;
+  border-top: 4px solid #2dd4bf;
+  padding: 10px 20px;
+}
+
+.stat h3 {
+  font-size: 30px;
+  margin: 5px 0;
+  color: #2dd4bf;
+}

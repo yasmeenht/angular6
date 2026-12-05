@@ -1,0 +1,14 @@
+.not-found {
+  margin: 60px 40px;
+}
+
+.not-found h1 {
+  font-size: 70px;
+  color: #f87171;
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+}

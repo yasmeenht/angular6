@@ -1,0 +1,23 @@
+.categories {
+  margin: 0 40px;
+}
+
+.categories button {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #2dd4bf;
+  padding: 10px 14px;
+  margin: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.categories button.selected {
+  background-color: #2dd4bf;
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.message {
+  margin: 10px 40px;
+  color: #facc15;
+}
