@@ -1,34 +1,37 @@
-.card {
-  border-width: 2px;
-}
-
 .category {
-  color: #94a3b8;
-  font-style: italic;
+  color: #db2777;
+  font-size: 14px;
+  letter-spacing: 1px;
 }
 
 .available {
-  background-color: #1e293b;
+  background: rgba(255, 255, 255, 0.35);
 }
 
 .unavailable {
-  background-color: #334155;
-  opacity: 0.5;
+  background: rgba(255, 255, 255, 0.15);
+  opacity: 0.6;
 }
 
 .offer {
   display: inline-block;
-  background-color: orange;
-  color: black;
-  padding: 3px 8px;
+  background: linear-gradient(135deg, #fb7185, #e11d48);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
 }
 
 .big-discount {
-  color: #f87171;
-  font-weight: bold;
-  font-size: 18px;
+  background: #e11d48;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
 }
 
 .small-discount {
-  color: #facc15;
+  background: rgba(255, 255, 255, 0.7);
+  color: #be185d;
+  padding: 2px 8px;
+  border-radius: 10px;
 }

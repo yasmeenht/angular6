@@ -1,25 +1,38 @@
 .welcome {
+  text-align: center;
+  margin: 40px auto 20px;
   padding: 40px;
-  border-left: 6px solid #2dd4bf;
-  margin: 20px 40px;
-  background-color: #1e293b;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 25px;
+}
+
+.welcome h1 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  color: #be185d;
+  margin-top: 0;
 }
 
 .stats {
   display: flex;
-  gap: 15px;
-  margin: 0 40px;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
 }
 
 .stat {
-  flex: 1;
-  background-color: #1e293b;
-  border-top: 4px solid #2dd4bf;
-  padding: 10px 20px;
+  width: 180px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
 }
 
 .stat h3 {
-  font-size: 30px;
-  margin: 5px 0;
-  color: #2dd4bf;
+  font-size: 34px;
+  margin: 15px 0 0;
+  color: #db2777;
 }

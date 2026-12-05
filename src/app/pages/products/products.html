@@ -5,7 +5,7 @@
     <div
       class="card"
       [ngClass]="{ available: product.isAvailable, unavailable: !product.isAvailable }"
-      [ngStyle]="{ 'border-color': product.discount > 0 ? 'orange' : '#ddd' }"
+      [ngStyle]="{ 'border-color': product.discount > 0 ? '#ec4899' : 'white' }"
     >
       <img [src]="product.image" [alt]="product.name" />
 
